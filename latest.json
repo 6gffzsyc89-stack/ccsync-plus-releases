@@ -1,7 +1,8 @@
 {
-  "version": "11.2",
-  "build": "205",
-  "url": "https://github.com/6gffzsyc89-stack/ccsync-plus-releases/releases/download/v11.2-b205/CCSync-plus_v11.2_2026-11-05_b205.zip",
-  "sha256": "cd46267ea514be02bdfc2f888680ffc634a0fb06972b7a34969aa521a52b89ae",
-  "notes": "CCSync+ v11.2 (build 205)"
+  "version": "11.3",
+  "build": "213",
+  "url": "https://github.com/6gffzsyc89-stack/ccsync-plus-releases/releases/download/v11.3-b213/CCSync-plus_v11.3_2026-11-26_b213.zip",
+  "mirrorUrl": "https://cdn.jsdelivr.net/gh/6gffzsyc89-stack/ccsync-plus-releases@main/releases/CCSync-plus_v11.3_2026-11-26_b213.zip",
+  "sha256": "4f9969e06440764fddbbeb8d63a6033722d89126bb82468eb3381161117441d4",
+  "notes": "CCSync+ v11.3 (build 213)"
 }
